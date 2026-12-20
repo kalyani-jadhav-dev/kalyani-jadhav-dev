@@ -40,7 +40,7 @@ Third year **B.Tech Computer Engineering** student (CGPA 9.4/10) and **Java Full
 
 | Project | Tech Stack | Description |
 |---|---|---|
-| **MediQueue** (Major Project) | Java, Spring Boot, WhatsApp API, MySQL | WhatsApp hospital queue system with a digital token and live waiting time in chat, no app install or login. Snooze, Cancel and Confirm buttons reduce no-shows. |
+| **MediQueue** (Major Project) | Java, Spring Boot,Hibernet WhatsApp API, MySQL | WhatsApp hospital queue system with a digital token and live waiting time in chat, no app install or login. Snooze, Cancel and Confirm buttons reduce no-shows. |
 | **Student Management System** | Java, Servlets, JSP, JDBC, PostgreSQL | ERP-style web app (MVC) to manage student records, courses and academic data with full CRUD. |
 | **SchemeSetu** | Spring Boot, Gemini API | Helps users discover and understand government schemes in simple language. |
 | **AgriAssist AI Chatbot** | Java, Spring Boot, AI | AI chatbot for farmers' agriculture queries, built as a team at Flowzint Hackathon. |
