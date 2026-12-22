@@ -58,6 +58,13 @@ Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Ful
 - **Seva First Innovation Challenge 2026:** reached the State-Level Jury Evaluation with a four-member team.
 - **GirlScript Summer of Code 2026:** 7 pull requests merged (bug fixes and features). [GSSoC'26 profile](https://gssoc.girlscript.org/profile/5684edce-9bf1-47ad-8f1c-8a30901a76cf)
 - **Google Developer Groups:** member, college Web Development team.
+- ### 🏅 GSSoC 2026 Badges
+
+<div align="center">
+  <a href="https://gssoc.girlscript.org/profile/5684edce-9bf1-47ad-8f1c-8a30901a76cf">
+    <img src="./assets/gssoc-badges.svg" width="100%" alt="GSSoC 2026 badges: First Step, Profile Complete, Contributor, Point Scorer, Rising Star, 5 PR Merge, Power Contributor, Bounty Hunter"/>
+  </a>
+</div>
 
 ---
 
