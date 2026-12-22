@@ -13,7 +13,7 @@
 
 </div>
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
 
@@ -34,7 +34,7 @@ Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Ful
 | **Integrations** | ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## 🚀 Projects
 
@@ -51,18 +51,19 @@ Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Ful
 - **Java Backend Developer Intern, Athenura** (Oct 2026 - Present): backend modules for a live project using Java 8 and Spring Boot, REST APIs with MySQL, Razorpay payment gateway integration and deployment.
 - **Java Full Stack Virtual Intern, EduSkills**: Java, JDBC, Spring Boot, backend development and database integration.
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## 🌸 Open Source & Achievements
 
 - **Seva First Innovation Challenge 2026:** reached the State-Level Jury Evaluation with a four-member team.
 - **GirlScript Summer of Code 2026:** 7 pull requests merged (bug fixes and features). [GSSoC'26 profile](https://gssoc.girlscript.org/profile/5684edce-9bf1-47ad-8f1c-8a30901a76cf)
 - **Google Developer Groups:** member, college Web Development team.
-- ### 🏅 GSSoC 2026 Badges
+
+### 🏅 GSSoC 2026 Badges
 
 <div align="center">
   <a href="https://gssoc.girlscript.org/profile/5684edce-9bf1-47ad-8f1c-8a30901a76cf">
-    <img src="./assets/gssoc-badges.svg" width="100%" alt="GSSoC 2026 badges: First Step, Profile Complete, Contributor, Point Scorer, Rising Star, 5 PR Merge, Power Contributor, Bounty Hunter"/>
+    <img src="./gssoc-badges.svg" width="100%" alt="GSSoC 2026 badges: First Step, Profile Complete, Contributor, Point Scorer, Rising Star, 5 PR Merge, Power Contributor, Bounty Hunter"/>
   </a>
 </div>
 
