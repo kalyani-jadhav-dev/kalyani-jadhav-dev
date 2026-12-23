@@ -40,7 +40,7 @@ Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Ful
 
 | Project | Tech Stack | Description |
 |---|---|---|
-| **MediQueue** (Major Project) | Java, Spring Boot, MySQL, Render | Smart hospital queue management that generates a digital token for each patient and shows a live waiting time. Wait time is recalculated from the doctor's actual consultation speed, and vacated slots are reassigned to the next waiting patient. [Live Demo](https://mediqueue-1-intj.onrender.com) |
+| **MediQueue** (Major Project) | Java, JSpring Boot, MySQL, Java8, ender | Smart hospital queue management that generates a digital token for each patient and shows a live waiting time. Wait time is recalculated from the doctor's actual consultation speed, and vacated slots are reassigned to the next waiting patient. [Live Demo](https://mediqueue-1-intj.onrender.com) |
 | **SchemeSetu** | Spring Boot, Gemini API | Helps users discover and understand relevant government schemes in simple language. |
 | **AgriAssist AI Chatbot** | Java, Spring Boot, AI | AI chatbot for farmers' agriculture-related queries, built as a team at the Flowzint Hackathon. |
 
