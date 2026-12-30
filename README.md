@@ -2,7 +2,7 @@
 
 <img src="./header.svg" width="100%" alt="Kalyani Jadhav - Java Full Stack Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&height=40&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+Spring+Security+%2B+JWT;Open+Source+Contributor+%40+GSSoC+2026;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing animations"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&height=40&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+Spring+Security+%2B+JWT;Open+Source+Contributor+%40+GSSoC+2026;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing Animations"/>
 
 <br/>
 
@@ -17,7 +17,13 @@
 
 ## 👩‍💻 About Me
 
-Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Full Stack Developer**. I build REST-based applications with Java 8, Spring Boot, JPA and MySQL, secure them with Spring Security and JWT, and integrate services like Razorpay and the Gemini API. I write unit tests with JUnit and Mockito, and have working knowledge of Docker and AWS. Currently working as a **Java Backend Developer Intern at Athenura**, and looking for internship and placement opportunities.
+Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Full Stack Developer**. I build REST-based applications with Java 8, Spring Boot, JPA and MySQL, secure them with Spring Security and JWT, and integrate services like Razorpay and the Gemini API. I write unit tests with JUnit and Mockito, and have working knowledge of Docker and AWS. Currently working as a **Java Backend Developer Intern at Athenura**, and looking for 
+
+
+
+
+
+nternship and placement opportunities.
 
 ---
 
