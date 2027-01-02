@@ -17,7 +17,7 @@
 
 ## 👩‍💻 About Me
 
-Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Full Stack Developer**. I build REST-based applications with Java 8, Spring Boot, JPA and MySQL, secure them with Spring Security and JWT, and integrate services like Razorpay and the Gemini API. I write unit tests with JUnit and Mockito, and have working knowledge of Docker and AWS. Currently working as a **Java Backend Developer Intern at Athenura**, and looking for 
+Third year **B.Tech Computer Engineering** student (CGPA 9.49/10) and **Java Full Stack Developer**. I build REST-based applications with Java 8, Spring Boot, JPA and MySQL, secure them with Spring Security and JWT, and integrate services like Razorpay and the Gemini API. I write unit tests with JUnit and Mockito, and have Working knowledge of Docker and AWS. Currently working as a **Java Backend Developer Intern at Athenura**, and looking for 
 
 
 
